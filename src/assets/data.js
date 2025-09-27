@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "Which girl melon love most?",
+      option1: "kasuni",
+      option2: "kaushani",
+      option3: "Ayodya",
+      option4: "Sandu",
+      ans: 2,
+    },
+    {
+      question: "Who is Aunty Killer?",
+      option1: "Keshan",
+      option2: "Sithum",
+      option3: "Pasindu",
+      option4: "jeffry",
+      ans: 4,
+    },
+    {
+      question: "Who ,s  want fuck with piyumi botheju?",
+      option1: "keshan",
+      option2: "akash",
+      option3: "kavindu",
+      option4: "Sandeha",
+      ans: 1,
+    },
+    {
+      question: "who is ICBT playboy??",
+      option1: "sandeha",
+      option2: "melon",
+      option3: "both of them",
+      option4: "none of them",
+      ans: 3,
+    },
+    {
+      question: "How is feet lover of girl?",
+      option1: "keshan",
+      option2: "pasindu",
+      option3: "melon",
+      option4: "pasindu and melon",
+      ans: 4,
+    },
+  ];
